@@ -121,6 +121,7 @@ body {
 }
 
 .profile-image-hero {
+    margin-top:80px;
     position: relative;
     z-index: 1;
 }
@@ -505,6 +506,7 @@ body {
     right: -2px;
     bottom: -2px;
     background: var(--gradient-shine);
+    color:white;
     border-radius: 20px;
     opacity: 0;
     transition: opacity 0.5s ease;
@@ -519,6 +521,7 @@ body {
     transform: translateY(-15px) scale(1.03);
     box-shadow: var(--shadow-hover), var(--shadow-glow);
     border-color: transparent;
+    color:var(--text-light);
 }
 
 .project-header h4 {
@@ -534,6 +537,7 @@ body {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    color:white;
 }
 
 .project-duration {
