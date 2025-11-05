@@ -1,0 +1,130 @@
+次の条件でポートフォリオWebサイトをHTML、CSS、JavaScriptのみで作成してください。
+すべてのコードを出力してください。（index.html、style.css、script.js）
+not including backend code just only frontend code(html,css,javascript only) for deploying on GitHub , only use HTML,CSS,JavaScript not including others
+add animation by javascript
+---
+
+#### 🌈 **デザイン条件**
+
+* メインカラー：黒と白のグラデーション
+* シンプルでモダンなデザイン
+* スクロール時にふんわりとアニメーションが入る
+* レスポンシブ対応（スマホでもきれいに見える）
+* ロゴ（左上）は「イ　ポートフォリオ」
+* フォントは見やすい日本語フォント（例：Meiryo）
+
+---
+
+#### 💁‍♀️ **プロフィール**
+
+* 名前：イ チョウ ジン テイン
+* 現在地：東京、日本
+* メール：eichozintheint2559@gmail.com 
+* Webサイト：[https://actone-vital.com/](https://actone-vital.com/)
+* GitHub：[https://github.com/eichozintheint](https://github.com/eichozintheint)
+
+**自己紹介文：**
+私は2025年2月に工学士を取得しました。
+在学中および卒業後に、PHPを用いたWeb開発プロジェクトに携わり、Webアプリケーションの設計・実装・テストの経験を積みました。
+
+大学の最終年度にはジュニア開発者として1年間勤務し、プロジェクト進行管理のスキルを習得しました。
+また、日本語教育の経験もあり、ミャンマーの学習者に日本語を教える中で、分かりやすく丁寧に指導する力を身につけました。
+
+現在はJavaを中心に学習を進めており、AIを活用したJavaアプリケーションやSpring Bootを用いた開発にも取り組んでいます。
+これらの経験を活かし、技術力とコミュニケーション能力の両面から、より良いシステム開発に貢献したいと考えています。
+
+日本語能力試験（JLPT）N3に2022年12月に合格し、現在はN2およびN1レベルの学習を進めています。
+
+---
+
+#### 🧠 **スキル** with progress bar with % 
+
+| スキル         | レベル   |
+| ----------- | ----- |
+| HTML        | ★★★★★ |
+| CSS         | ★★★★★ |
+| Bootstrap   | ★★★★☆ |
+| JavaScript  | ★★★★☆ |
+| PHP         | ★★★★☆ |
+| Laravel     | ★★★★☆ |
+| Java        | ★★★☆☆ |
+| Spring Boot | ★★★☆☆ |
+| Python      | ★★★☆☆ |
+| C++         | ★★★☆☆ |
+| Git         | ★★★★☆ |
+
+**言語スキル**
+
+* 日本語：90%
+* 英語：80%
+* ミャンマー語：100%（母国語）
+
+---
+
+#### 💼 **プロジェクト一覧**
+
+1. **AI Recipe Generator App**
+   　材料を入力するとAIが自動的にレシピを生成します。
+   　言語：HTML, CSS, Bootstrap, Thymeleaf, Spring Boot, AIモデル
+
+2. **DMM Boost**
+   　QA（品質保証担当）としてテストケース設計・作成・検証を担当。
+   　メンバー：5名
+   　言語：HTML, CSS, JavaScript, React JS, PHP, Laravel
+   　DB：MySQL
+
+3. **Online Book Ordering System**
+   　リーダーとしてチームを指導。
+   　アカウント作成、カート、注文、メール送信機能を実装。
+   　メンバー：2名
+   　言語：HTML, CSS, JavaScript, Bootstrap, PHP
+   　DB：MySQL
+
+4. **Blog Post CRUD System**
+   　1人で全機能を実装（認証・CRUD・SMTPメール）。
+   　言語：HTML, CSS, JavaScript, Bootstrap, PHP, Laravel
+   　DB：MySQL
+
+5. **Face Recognition-Based Teacher Attendance System**
+   　顔認証による教師出席管理。CSVで日次記録。
+   　言語：Python
+
+6. **Hotel Booking System**
+   　宿泊予約システム。
+   　言語：HTML, CSS, JavaScript, Bootstrap, PHP, Laravel
+   　DB：MySQL
+
+7. **Fingerprint-based Entry Record System For IT Department**
+   　組み込みシステム開発。
+   　言語：C++
+   　DB：MySQL
+
+8. **Student Information System**
+   　チュートリアル点数と出席率のCRUD機能を担当。
+   　言語：HTML, CSS, JavaScript, PHP
+   　DB：MySQL
+
+---
+
+#### 💡 **機能要件**
+
+* ナビゲーションバー（ホーム、プロフィール、スキル、プロジェクト、お問い合わせ） 
+* スムーススクロール
+* セクションごとのフェードインアニメーション
+
+---
+
+#### 🎨 **アニメーション例**
+
+* ヘッダーテキストがフェードアップ
+* プロジェクトカードがスクロール時にスライドイン
+* スキルバーがアニメーションで伸びる
+
+---
+
+上記の内容で、美しく動くポートフォリオWebサイトを作成してください。
+**全てのHTML、CSS、JavaScriptのコードを出力してください。**
+
+---including contact us box(just display) and add profile picture 
+
+
